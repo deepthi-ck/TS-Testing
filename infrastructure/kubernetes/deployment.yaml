@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: tstesting
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: tstesting
+  template:
+    metadata:
+      labels:
+        app: tstesting
+    spec:
+      containers:
+        - name: api
+          image: tstesting:local
+          ports:
+            - containerPort: 3000
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            runAsNonRoot: true

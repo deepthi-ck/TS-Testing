@@ -1,0 +1,829 @@
+{
+  "count": 103,
+  "metrics": [
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Static Analysis Metric",
+      "l5": "Execution Path Integrity",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Decision Coverage",
+      "l5": "Decision Outcome Verification",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Condition Coverage",
+      "l5": "Logical Sub-expression Validation",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Logic Coverage Metric",
+      "l5": "Total Logical Combinatorial Coverage",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Maintainability Analysis",
+      "l5": "Technical Debt Impact",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Structural Analysis",
+      "l3": "Cyclomatic Complexity",
+      "l4": "Test Prioritization",
+      "l5": "QA Resource Allocation",
+      "ts": "Lizard",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Maintainability Evaluation",
+      "l5": "Technical Debt Impact",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Testability Analysis",
+      "l5": "Unit Test Complexity",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Risk Detection",
+      "l5": "Defect Probability",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Refactoring Guidance",
+      "l5": "Modularization Opportunity",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Code Review Support",
+      "l5": "Reviewer Fatigue Factor",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Testing Effort Prioritization",
+      "l5": "QA Resource Allocation",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Readability / Maintainability",
+      "l3": "Cognitive Complexity",
+      "l4": "Code Understandability Analysis",
+      "l5": "Human Cognitive Load",
+      "ts": "sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Defect Propagation Risk Detection",
+      "l5": "Multi-Point Failure Probability",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Refactoring Identification",
+      "l5": "Redundancy Localization",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Code Quality Assessment",
+      "l5": "Structural Cleanliness Score",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Test Maintenance Reduction",
+      "l5": "Test Suite Streamlining",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Refactoring Opportunity Detection",
+      "l5": "Abstraction Potential",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Risk-Based Testing Prioritization",
+      "l5": "Regression Focus Mapping",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Code Quality Auditing",
+      "l3": "Code Duplication",
+      "l4": "Maintainability Testing",
+      "l5": "Synchronization Verification",
+      "ts": "jscpd",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Rule Detection Test",
+      "l5": "Violation Density per KLOC",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Unused Variable Detection",
+      "l5": "Resource Waste Identification",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Naming Convention Validation",
+      "l5": "Semantic Consistency Score",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Code Style Rule Validation",
+      "l5": "Syntactic Uniformity Score",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Complexity Rule Detection",
+      "l5": "Structural Threshold Monitoring",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Rule Severity Classification",
+      "l5": "Impact Prioritization",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Multiple Violations Detection",
+      "l5": "Aggregated Risk Assessment",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "False Positive Prevention",
+      "l5": "Accuracy Tuning",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Custom Rule Validation",
+      "l5": "Project-Specific Enforcement",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Configuration File Handling",
+      "l5": "Environment Standardization",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "CI/CD Integration Validation",
+      "l5": "Automated Gatekeeping",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Static Code Analysis",
+      "l3": "Lint / Rule Violations",
+      "l4": "Violation Reporting Validation",
+      "l5": "Quality Audit Trail",
+      "ts": "biome",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Secure Coding Validation",
+      "l5": "Best Practice Compliance",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Input Validation Testing",
+      "l5": "Entry Point Sanitization",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Data Flow Security Analysis",
+      "l5": "Sensitive Information Tracking",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Authentication & Authorization Weakness Detection",
+      "l5": "Access Control Verification",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Dependency & Library Vulnerability Detection",
+      "l5": "Supply Chain Security",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Compliance & Security Standard Validation",
+      "l5": "Regulatory Alignment",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Static Vulnerabilities (SAST)",
+      "l4": "Security Vulnerability Detection",
+      "l5": "Exploit Surface Identification",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Transitive Dependency Analysis",
+      "l5": "Hidden Relationship Mapping",
+      "ts": "cyclonedx/cdxgen",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "License Compliance Testing",
+      "l5": "Legal Risk Validation",
+      "ts": "OSS Review Toolkit (cdxgen license proxy -- ORT not installed)",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Supply Chain Security Analysis",
+      "l5": "Trust Integrity Verification",
+      "ts": "OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Dependency Health Monitoring",
+      "l5": "Community Vitality Tracking",
+      "ts": "GitHub API (/repos/nestjs/nest + /releases/latest) + npm downloads API",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Risk Prioritization",
+      "l5": "Mitigation Effort Ranking",
+      "ts": "Grype v0.110.0",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Continuous Dependency Monitoring",
+      "l5": "Real-Time Alerting",
+      "ts": "Dependabot (GitHub Security Advisories API: GET /repos/nestjs/nest/security-advisories)",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Vulnerability Dependency Detection",
+      "l5": "Known CVE Count",
+      "ts": "OSV-Scanner (OSV REST API v1: POST https://api.osv.dev/v1/querybatch)",
+      "emitted": "No"
+    },
+    {
+      "l2": "Security White-box Testing",
+      "l3": "Dependency Risk (SCA)",
+      "l4": "Outdated Dependency Detection",
+      "l5": "Version Lag Assessment",
+      "ts": "npm-check-updates (ncu) v19.6.6",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Unit Testing Support",
+      "l5": "Test Case Granularity",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Dead Code Detection",
+      "l5": "Unreachable Logic Identification",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Test Completeness Evaluation",
+      "l5": "Coverage Gap Analysis",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Basic Logic Validation",
+      "l5": "Surface-Level Correctness",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Statement Coverage",
+      "l4": "Code Execution Verification",
+      "l5": "Statement Coverage %",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Conditional Logic Testing",
+      "l5": "Boolean Accuracy Check",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Control Flow Validation",
+      "l5": "Sequence Integrity Mapping",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Loop Condition Testing",
+      "l5": "Iteration Boundary Verification",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Edge Case Detection",
+      "l5": "Boundary Failure Identification",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Logic Error Detection",
+      "l5": "Branch Misdirection Discovery",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Test Case Completeness",
+      "l5": "Decision Coverage Gap Analysis",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Branch Coverage",
+      "l4": "Decision Outcome Verification",
+      "l5": "Branch Coverage %",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Path Execution Tracking",
+      "l5": "Path Execution Tracking",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Complete Coverage Path Verification",
+      "l5": "Full Logic Validation",
+      "ts": "@opentelemetry/sdk-node",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Partial Path Coverage Detection",
+      "l5": "Gap Identification",
+      "ts": "fast-check",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Nested Condition Path Testing",
+      "l5": "Deep Logic Probing",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Loop Path Detection",
+      "l5": "Iterative Route Analysis",
+      "ts": "fast-check",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Unreachable Path Detection",
+      "l5": "Ghost Code Discovery",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Exception Path Handling",
+      "l5": "Error Flow Verification",
+      "ts": "knip",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Multi-Function Path Tracking",
+      "l5": "Cross-Component Mapping",
+      "ts": "eslint-plugin-security",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "CI/CD Integration Test",
+      "l5": "Automated Quality Enforcement",
+      "ts": "dependency-cruiser",
+      "emitted": "No"
+    },
+    {
+      "l2": "Control Flow Testing",
+      "l3": "Path Coverage",
+      "l4": "Path Detection Testing",
+      "l5": "Path Coverage %",
+      "ts": "eslint + eslint-plugin-sonarjs",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Coverage Quality Validation",
+      "l5": "Test Rigor Assessment",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Case Improvement Identification",
+      "l5": "Weak Spot Localization",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Edge Case Detection",
+      "l5": "Boundary Mutant Analysis",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Test Coverage Quality Validation",
+      "l5": "Test Rigor Assessment",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Mutation Testing",
+      "l3": "Mutation Score",
+      "l4": "Fault Detection Capability",
+      "l5": "Logic Error Sensitivity",
+      "ts": "stryker-mutator/core",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Regression Testing Monitoring",
+      "l5": "Coverage Delta %",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Test Suite Effectiveness Tracking",
+      "l5": "Discovery Power Assessment",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "CI/CD Quality Gate Enforcement",
+      "l5": "Deployment Readiness Guard",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Change Impact Analysis",
+      "l5": "Ripple Effect Mapping",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "New Code Testing Validation",
+      "l5": "Fresh Logic Proofing",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Test Regression/Coverage Analysis",
+      "l3": "Coverage Delta",
+      "l4": "Quality Improvement Measurement",
+      "l5": "Structural Health Benchmarking",
+      "ts": "vitest + @vitest/coverage-v8",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Variable Definition Detection",
+      "l5": "All-Defs Coverage %",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Definition-Use Mapping",
+      "l5": "Data Path Correlation",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Coverage Measurement",
+      "l5": "DU-Path Validation",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Uncovered Definition Detection",
+      "l5": "Dead Data Identification",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Edge Case Handling",
+      "l5": "Null and Boundary Flow Analysis",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Definition Coverage",
+      "l4": "Reporting Validation",
+      "l5": "Audit Trail Verification",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Computational Use Detection (C-Use)",
+      "l5": "Data Processing Validation",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Predicate Use Detection (P-Use)",
+      "l5": "Logic Influence Assessment",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Definition-Use Pair Identification",
+      "l5": "Path Correlation Mapping",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "All-Uses Coverage Verification",
+      "l5": "Comprehensive Data Proofing",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Partial Uses Coverage Detection",
+      "l5": "Data Flow Gap Analysis",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Multiple Definitions Handling",
+      "l5": "Ambiguity Resolution",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Cross-Function Use Detection",
+      "l5": "Inter-procedural Tracking",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Unreachable Use Detection",
+      "l5": "Ghost Use Identification",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Coverage Reporting Validation",
+      "l5": "Data Integrity Audit",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Data Flow Testing",
+      "l3": "All Uses Coverage",
+      "l4": "Variable Use Detection",
+      "l5": "All-Uses Coverage %",
+      "ts": "ts-morph",
+      "emitted": "No"
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Risk-Based Testing Prioritization",
+      "l5": "Code Churn Score",
+      "ts": "pydriller",
+      "emitted": "No"
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Regression Testing Focus",
+      "l5": "Impact-Driven Verification",
+      "ts": "pydriller",
+      "emitted": "Yes"
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Defect Prediction",
+      "l5": "Fault Probability Modeling",
+      "ts": "pydriller",
+      "emitted": "No"
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Test Case Maintenance Identification",
+      "l5": "Validation Suite Updates",
+      "ts": "pydriller",
+      "emitted": "No"
+    },
+    {
+      "l2": "Development Process Analysis",
+      "l3": "Code Churn",
+      "l4": "Change Impact Analysis",
+      "l5": "Side Effect Mapping",
+      "ts": "pydriller",
+      "emitted": "No"
+    }
+  ]
+}
